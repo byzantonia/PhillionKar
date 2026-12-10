@@ -11,7 +11,7 @@
         "pts": 10
       },
       "c": {
-        "n": "Too Clever",
+        "n": "Sus",
         "pts": 15
       },
       "s": {
@@ -393,7 +393,8 @@
           {
             "t": "alltiera",
             "al": [
-              "allt"
+              "allt",
+              "alt"
             ],
             "k": "k"
           },
@@ -2257,7 +2258,9 @@
           },
           {
             "t": "MrChadwick",
-            "al": [],
+            "al": [
+              "Chadwick"
+            ],
             "k": "s"
           },
           {
@@ -2303,6 +2306,11 @@
             "k": "p"
           },
           {
+            "t": "Purpey",
+            "al": [],
+            "k": "s"
+          },
+          {
             "t": "Istoria",
             "al": [],
             "k": "s"
@@ -2336,7 +2344,9 @@
           },
           {
             "t": "awobbuffet",
-            "al": [],
+            "al": [
+              "awob"
+            ],
             "k": "s"
           },
           {
@@ -2765,7 +2775,8 @@
           {
             "t": "Counterstrike",
             "al": [
-              "CS2"
+              "CS2",
+              "CSGO"
             ],
             "k": "r"
           },
@@ -2803,6 +2814,11 @@
             "t": "Big Walk",
             "al": [],
             "k": "d"
+          },
+          {
+            "t": "Wordle",
+            "al": [],
+            "k": "s"
           }
         ]
       },
