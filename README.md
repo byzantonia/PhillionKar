@@ -1,6 +1,6 @@
 ﻿# PhillionKar
 
-A private-use adaptation of Krillion's daily dive using all seven questions, 556 accepted answers, aliases, rarity tiers, and the 25-second timer from `phillionkar.json`.
+A private-use adaptation of Krillion's daily dive using all seven questions, accepted answers, aliases, rarity tiers, and the 25-second timer from `phillionkar.json`.
 
 The game uses the original public descent renderer, styles, font, ocean backgrounds, boat, mascot and rarity sprites. The local controller replaces the original remote question/answer APIs. Source provenance and adaptations are recorded in [vendor/NOTICE.md](vendor/NOTICE.md).
 
@@ -27,13 +27,13 @@ Standard GitHub Pages sites are publicly accessible, including when their URL is
 - The same six rarity tiers, animations and scoring: 10, 15, 30, 60, 85 and 100 points. Every point sinks the player 10 metres.
 - Canonical names and all supplied aliases are accepted. Matching ignores case, accents, punctuation and spacing. Unambiguous typo suggestions are previewed for confirmation unless this preference is disabled.
 - Rejected answers allow another attempt while the timer runs. At the buzzer, the current draft is submitted; a miss earns zero points.
-- Opening a menu pauses the timer. Closing it resumes the dive. Leaving the tab without opening a menu lets the timer continue.
-- Daily mode permits one completed dive per browser per local calendar day. Unlimited permits replaying the same seven-question pack.
-- An archive and logbook save results on the current browser. The result screen includes the original dive-log chart, score bands, copy/share controls and expandable answer sheets with search and rarity filters.
-- Settings include the original high contrast, low power, answer correction, rejected-entry clearing and share-link preferences. Untimed practice applies to new Unlimited dives.
+- Progress is saved on this browser. The timer keeps running when you leave the tab.
+- Replay the same seven-question pack as often as you like. Use PLAY AGAIN on the result screen or return to the surface to begin a new dive. There is no daily lock.
+- The result screen includes a local logbook, the original dive-log chart, score bands, copy/share controls and expandable answer sheets with search and rarity filters.
+- The interface contains the game and inline how-to instructions. Navigation menus, settings screens, archive/pack links and promotional content are removed.
 - Sound uses the original synthesized audio and can be toggled with the speaker button.
 
-All seven prompts remain the same each day because this repository contains one supplied pack. There is no remote leaderboard, shared accounts or friends service. Puffer Party links open the original multiplayer game on krillion.io. No original analytics, advertising, cookie-consent scripts, payment flows, remote API calls or authentication data are bundled. The local game makes no external requests during play.
+All seven prompts remain the same each day because this repository contains one supplied pack. There is no remote leaderboard, shared accounts or friends service. No original analytics, advertising, cookie-consent scripts, payment flows, remote API calls or authentication data are bundled. The local game makes no external requests during play.
 
 ## Edit the pack
 
@@ -41,8 +41,9 @@ Edit `phillionkar.json` while keeping seven entries in `game.qs`. Each question 
 
 ## Checks
 
-`npm test` checks pack validity, every answer and alias, normalization, typo suggestions, scoring and spoiler-free share text. Browser verification also covers all six rarity effects, the complete seven-round flow, timer expiry, save/resume, menu pause, archive, result answer sheets, settings and mobile layout.
+`npm test` checks pack validity, every answer and alias, normalization, typo suggestions, scoring and spoiler-free share text. Browser verification also covers all six rarity effects, the complete seven-round flow, timer expiry, save/resume, repeat plays, legacy daily-save compatibility, result answer sheets and mobile layout.
 
 ## Assets
 
 Original source and asset provenance: [vendor/NOTICE.md](vendor/NOTICE.md). The VT323 font is by Peter Hull; its SIL Open Font License is included at `assets/VT323-LICENSE.txt`.
+

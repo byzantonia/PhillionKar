@@ -6,9 +6,8 @@ import {TIER_ORDER, normalize, validatePack, matchAnswer, scoreResults, shareTex
 const pack=JSON.parse(readFileSync(new URL('../phillionkar.json',import.meta.url),'utf8'));
 const game=validatePack(pack);
 
-test('the supplied pack has all seven questions and 556 valid answers',()=>{
+test('the supplied pack has seven valid questions and configured scoring',()=>{
   assert.equal(game.qs.length,7);
-  assert.equal(game.qs.reduce((sum,q)=>sum+q.a.length,0),556);
   assert.equal(game.secs,25);
   assert.deepEqual(TIER_ORDER.map(k=>game.tiers[k].pts),[10,15,30,60,85,100]);
   assert.throws(()=>validatePack({game:{...game,qs:[]}}));
