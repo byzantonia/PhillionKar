@@ -1,0 +1,3373 @@
+{
+  "format": "custom-krillion",
+  "version": 1,
+  "game": {
+    "title": "PhillionKar",
+    "desc": "",
+    "secs": 25,
+    "tiers": {
+      "p": {
+        "n": "Plankton",
+        "pts": 10
+      },
+      "c": {
+        "n": "Too Clever",
+        "pts": 15
+      },
+      "s": {
+        "n": "Schooler",
+        "pts": 30
+      },
+      "r": {
+        "n": "Rare",
+        "pts": 60
+      },
+      "d": {
+        "n": "Deep Cut",
+        "pts": 85
+      },
+      "k": {
+        "n": "One in a Krillion",
+        "pts": 100
+      }
+    },
+    "qs": [
+      {
+        "q": "Name a member of CRIT",
+        "a": [
+          {
+            "t": "Cheesey",
+            "al": [
+              "LeCheesey",
+              "Cheese"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Papa Palpatine",
+            "al": [
+              "Palp",
+              "Palpatine",
+              "Deadwrong",
+              "Deadwrong77"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "hikaru",
+            "al": [
+              "hikaaaru",
+              "nothikaru"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "DrEvilsin",
+            "al": [
+              "Evilsin"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "ryejpeg",
+            "al": [
+              "rye"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "cyaan",
+            "al": [
+              "_cyaan",
+              "cyan"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "boofswag",
+            "al": [
+              "boof",
+              "b00f",
+              "b00fswag"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "TheNerdyGeek",
+            "al": [
+              "Nerdy",
+              "NerdyGeek"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "HesMadMax",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "NoMercy",
+            "al": [
+              "mericy"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "MrBurningBear",
+            "al": [
+              "BurningBear"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "TimothySquad",
+            "al": [
+              "Timothy",
+              "lucade",
+              "lucad.e"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Foolating",
+            "al": [
+              "Fool",
+              "foolathin"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "seathesee",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "gully",
+            "al": [
+              "missing_lyre"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "emmr0s3",
+            "al": [
+              "emm",
+              "emmrose",
+              "emm rose"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Alfir",
+            "al": [
+              "alfirlove",
+              "stargazinglove"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Hungerbears",
+            "al": [
+              "Centaur"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Jester",
+            "al": [
+              "TheJester",
+              "TheJester189"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Coff3w",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Technography",
+            "al": [
+              "technomancing",
+              "techno"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Sidlox6YT",
+            "al": [
+              "Sidlox"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Squinz",
+            "al": [
+              "Squ1nz"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Zekor",
+            "al": [
+              "Zekor5"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "PhilipKar37",
+            "al": [
+              "Philip",
+              "PhilipKar",
+              "Philip Kar"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Izzy_The_Tiger",
+            "al": [
+              "1zzy_The_Tiger",
+              "Izzy",
+              "1zzy"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Eternalsunbear",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "m_downtown",
+            "al": [
+              "reassurancebucket"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Avocado_Stapler0",
+            "al": [
+              "Avocado",
+              "Avocado_Stapler",
+              "Avocado Stapler",
+              "quickdonkey",
+              "quickdonkey958"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "dangertoad",
+            "al": [
+              "dangertoadd",
+              "danger toad"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Zetie",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Aurasyte",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Haileyy_",
+            "al": [
+              "Hailey",
+              "Haileyy",
+              "Hailee"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "gekidp",
+            "al": [
+              "Capylisa"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "choruscuro",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Snowhkay",
+            "al": [
+              "snow5"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Kairugato",
+            "al": [
+              "Kairu"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "R1moo",
+            "al": [
+              "Rimuu",
+              "R1muu",
+              "Rimoo"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "emyri",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Seraphim_Here",
+            "al": [
+              "Seraphim"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Kolborn",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Zslo",
+            "al": [
+              "zslo_",
+              "Zander"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "GangstaAnt",
+            "al": [
+              "Ant"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Lukasch",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Fail Salot",
+            "al": [
+              "Fuchsia"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Kitsune",
+            "al": [
+              "Kitsunekochan"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "NarrowFlare",
+            "al": [
+              "Narrow"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "britknees",
+            "al": [
+              "brit"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "BeefyBoulevard",
+            "al": [
+              "beefy",
+              "elfe"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "alltiera",
+            "al": [
+              "allt"
+            ],
+            "k": "k"
+          },
+          {
+            "t": "racechamp",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "revsolo",
+            "al": [
+              "rev"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "AimeeGotLost",
+            "al": [
+              "Aimee"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "HtoonCrimes",
+            "al": [
+              "htoon"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "polter_GHOST",
+            "al": [
+              "polter"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Idkyes123",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "ruitsand",
+            "al": [
+              "ruit"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Syanide1",
+            "al": [
+              "Syan"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Arta_Balata",
+            "al": [
+              "ArtaBalata",
+              "Arta"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "habesans",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "ikakami",
+            "al": [
+              "inky",
+              "inkykii"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "redde_",
+            "al": [
+              "red"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "bumblebeaniee",
+            "al": [
+              "bumblebonk",
+              "bumble"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "NyeBuoi",
+            "al": [
+              "Nye"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Gozi",
+            "al": [
+              "gozi25"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "miaaberry",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Caesar_Penguinus",
+            "al": [
+              "Penguin"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Deevyne",
+            "al": [
+              "DeevyneMC"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "staarie",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "ddanb0t",
+            "al": [
+              "danb0t"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "gnome27",
+            "al": [
+              "Gnome",
+              "yourmama_07518",
+              "yourmama"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Tyedye",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Vyrixon",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Lilicow",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Alzakz",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Aggronian",
+            "al": [
+              "Aggro"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Mars",
+            "al": [
+              "Noamars",
+              "noa"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Elyssen",
+            "al": [
+              "Elyssen1",
+              "Lyss"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Marsi",
+            "al": [
+              "marsiguess"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Evoodo123",
+            "al": [
+              "Evoodo"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Caity",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Festive",
+            "al": [
+              "Festivities",
+              "_Festivities_"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Kasixna",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Mantarayx",
+            "al": [
+              "Manta"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "korbiez",
+            "al": [
+              "korb"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Juniper",
+            "al": [
+              "HouseofJuniper"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Senya",
+            "al": [
+              "Senyanyanya"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Vashh",
+            "al": [
+              "vunisauruz"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Repito",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "ItsAly",
+            "al": [
+              "Aly"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Anchis",
+            "al": [
+              "anchis3"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Pablo",
+            "al": [
+              "Pablopiro"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "kosvy",
+            "al": [
+              "kc"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "StickyCryptid",
+            "al": [
+              "Sticky"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Pomodowl",
+            "al": [
+              "Momo"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Kaeiis",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Dayrisk",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "frootyiloops",
+            "al": [
+              "marshedmallowe"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Zentropy_",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "emo_kotek",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "ThatDarkPhoenix",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Basinity",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Kestrell",
+            "al": [
+              "_kestrell_"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "ori_cat_",
+            "al": [
+              "oriicat",
+              "ori",
+              "ori bot",
+              "ori_bot_"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Versiak",
+            "al": [],
+            "k": "c"
+          },
+          {
+            "t": "Dux",
+            "al": [
+              "Duxlyne"
+            ],
+            "k": "c"
+          },
+          {
+            "t": "Jazgotek",
+            "al": [
+              "Jaz"
+            ],
+            "k": "c"
+          },
+          {
+            "t": "rwuri",
+            "al": [
+              "Ruri"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Luna",
+            "al": [
+              "Luna_The1ntr0vert",
+              "Luna_TheIntrovert"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Wyvirnn",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "wildlyfleur",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "DireDireDockz",
+            "al": [
+              "Ness"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "v1onewarrior",
+            "al": [
+              "vlone",
+              "vlonewarrior",
+              "v1one"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "THE_DRIFTER_823",
+            "al": [
+              "Drifter",
+              "The_Drifter"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Ablatious",
+            "al": [
+              "EverlastingTable"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Farees06",
+            "al": [
+              "Farees"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Brandofmuffin",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "mysticalshuriken",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Kaffnip",
+            "al": [
+              "Kaff"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Doughnut",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Xader",
+            "al": [
+              "Xadersmi"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "ElijahPapsss",
+            "al": [
+              "Elijah",
+              "ElijahPaps"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Zavvygamer",
+            "al": [
+              "Zavvy"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Celure",
+            "al": [
+              "applebatch"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Sqxid",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Char",
+            "al": [
+              "CharIsStruggling"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "ilyuuz",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Sxtall",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Indo_Comrade",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Mikrowave_17",
+            "al": [
+              "Mikro",
+              "Mikrowave"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "reeselmao",
+            "al": [
+              "Reese",
+              "okreese"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Saphyion",
+            "al": [
+              "Saph"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "tuginha",
+            "al": [
+              "Tug"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Lordgard",
+            "al": [
+              "Lordgard_"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Bluecurtain",
+            "al": [
+              "gangry"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "AncientCherry",
+            "al": [
+              "AnAncientCherry",
+              "Cherry"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "King_Ender_Man",
+            "al": [
+              "Eman"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Mookachuu",
+            "al": [
+              "Mookachu",
+              "Mookie"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Byzantonia",
+            "al": [
+              "Byz"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Myky",
+            "al": [
+              "My_ky"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "JonnyBoi21",
+            "al": [
+              "JonnyBoi",
+              "Jonny"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "TheOnly1Steven",
+            "al": [
+              "Steven"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Kenna__m",
+            "al": [
+              "Kenna"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "FyreVT",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "LordBaconNugget",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Loviatar5",
+            "al": [
+              "Loviatar"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Sitwash",
+            "al": [
+              "Coco"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "kikithatsme",
+            "al": [
+              "kiki"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "dariaacherry",
+            "al": [
+              "dariaa"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Matorax",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "kaleste",
+            "al": [
+              "kale"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Boneware",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "ImSorry4",
+            "al": [
+              "ImSorry"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "ZOMBIES4PRES",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "KantoKairyu",
+            "al": [
+              "Kairyu"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Mr_Rempel",
+            "al": [
+              "Rempel",
+              "Mr Rempel"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Trybe",
+            "al": [
+              "Trybee"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "_ppaya",
+            "al": [
+              "ppaya",
+              "Papaya"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "vanivanvanilla",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "MiaTwintania",
+            "al": [
+              "Mia"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Juvenescent",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Mimmy42",
+            "al": [
+              "Mimmy"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Biggie",
+            "al": [
+              "Biggiesmalles25"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "h4ppyl0ser",
+            "al": [
+              "happyloser",
+              "happy",
+              "h4ppy"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Sunfrost132",
+            "al": [
+              "Sunfrost"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Arderis",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Irykia",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "SanchezSaysNO",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Dugnaldo",
+            "al": [
+              "Dug"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "dio_xz",
+            "al": [
+              "dio"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "swyshi",
+            "al": [
+              "swyshie",
+              "swysh"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Haewon",
+            "al": [
+              "haewonnnn"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Dogwoodwaffles1",
+            "al": [
+              "wafflemama",
+              "dogwood"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "qbbiie",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "_quikn_",
+            "al": [
+              "quikn"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Heair0",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "vyliaa",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Kaztec",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "velvux",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "AprilsThings",
+            "al": [
+              "April"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "MelloClapz",
+            "al": [
+              "Mello"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Sapphira_luv",
+            "al": [
+              "Sapphira"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Tuw_",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Niagiri",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "randomtauren",
+            "al": [],
+            "k": "r"
+          }
+        ]
+      },
+      {
+        "q": "Name a nation or faction from state 2.5 or 2.7 (must be on the wiki)",
+        "a": [
+          {
+            "t": "Westhelm",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Requiem",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Covenant",
+            "al": [
+              "Covenant"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Peacekeepers",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Al Qarasina",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Nevermore",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Infernus",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Linguini Mafia",
+            "al": [
+              "Lingulini Mafia",
+              "Mafia"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Elysium",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Starlyn",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Yggdrasil Guard",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Midnight Tower Haven",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Nation Of None",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Valley of Wheat",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Isles of Cow",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Sculk Cult",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The New Frontier",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Icarus",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Table",
+            "al": [
+              "Table"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Union Of The Rising Sun",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Observatory",
+            "al": [],
+            "k": "k"
+          },
+          {
+            "t": "Oasis",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Tricolor",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Aperion",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Luminara",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Harbourbloom",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Cass Coalition",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Pirate Republic",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Bloods o' Greed",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Canadian Cartel",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Beholder Network",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "The Commonwealth",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Arthon",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Sakuron",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Mykonos",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The Gauntlet",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Azcoria",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Aledonia",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Southern Alliance",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "BONZO",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "New Dawn",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "School of Dionysus",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Homestead",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Hermitshores",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "The Triumvirate",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Conquesodors",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Mattel",
+            "al": [
+              "Barbieland"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Calix Celestialis",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Conspiracy",
+            "al": [
+              "Conspiracy"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Concumal",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Fiji",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Nine Lives Village",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Blue Cross",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The Global Transport Network",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Imperia",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Ministry of Intelligence",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Bifröst",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Mythalia",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Home Owners Association",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Emporium",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Grave of Solace",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Chrysalis",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Veritas Valet",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Midnight Media",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The Iceberg",
+            "al": [
+              "Iceberg"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Gym Brotherhood",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Dairy Mafia",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Hearth",
+            "al": [
+              "Hearth"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "The Ordicrat",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Snow Shovelling Club",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Beach",
+            "al": [
+              "Beach"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Purrsia",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The Red Highlands",
+            "al": [
+              "Cowboys"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "The Solarion Circus",
+            "al": [
+              "Circus",
+              "The circus"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Pub Town",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The Hands of Imperia",
+            "al": [
+              "Hands of Imperia"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Dead Man's Chest",
+            "al": [
+              "DMC"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "DA SLIMES",
+            "al": [
+              "The Slimes"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "The Faithful of Imperia",
+            "al": [
+              "Faithful of Imperia"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "C.O.O.K.E.D. Desert",
+            "al": [
+              "Cooked Desert"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Witherspoons Corporate",
+            "al": [
+              "Witherspoons"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Black Brigade",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Silk Road",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "High Noon News",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "ABSOLUTE JUNGLE",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Penumbra",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The Anchor Knights",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Gateway Package Service",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "National Purgesketball Association",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "The Underground",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Double Edged Sword",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Pantheon’s Mantle",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Pantheon",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Point Hope",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Phoenix Info Co",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Lamplight Bureau",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Roots Alliance",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Bird's Nest",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "C.O.O.K.E.D. Jungle",
+            "al": [
+              "Cooked Jungle"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "The Apothecary and Friends",
+            "al": [
+              "Apothecary"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "The Imperial Library",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "The Sunrise Report",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Py Ara",
+            "al": [
+              "Pyara"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "LookSee's Lovers of Imperia",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Neighbourhood",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "GosIshTV",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "One Sip Cafe",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Meowls Rest",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Project Lazarus",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Free Generation",
+            "al": [
+              "Freegen"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "The Unbound",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Asteria",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Songbirds",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Imperia Remnants",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Ferrymen",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "New Highlands",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Free Birds Alliance",
+            "al": [],
+            "k": "s"
+          }
+        ]
+      },
+      {
+        "q": "Name any word from the \"We Are PhilipKar\" song",
+        "a": [
+          {
+            "t": "we",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "are",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "PhilipKar",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "carry",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "the",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "flame",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "fight",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "for",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "bunker",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "honor",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "his",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "name",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "we'll",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "courage",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "our",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "own",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "together",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "unbroken",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "RDM",
+            "al": [],
+            "k": "k"
+          },
+          {
+            "t": "tomorrow",
+            "al": [],
+            "k": "d"
+          }
+        ]
+      },
+      {
+        "q": "Name a Minecraft Civilization Event Host (e.g. State)",
+        "a": [
+          {
+            "t": "Ish's State",
+            "al": [
+              "ish",
+              "state",
+              "statesmp"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "MARCUSK",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "MagicGum",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "RIFT",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Sword4000",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Chumm Bucket",
+            "al": [
+              "Chumm"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Derpublic",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Dad's Kitchen",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Kangawooo",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Age of Defnd",
+            "al": [
+              "defnd"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Jontop",
+            "al": [
+              "ontop"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Singularity",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Osprey",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Noxeus",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "D-Brooklyn",
+            "al": [
+              "dbrooky"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "PixelPick",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Forte",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "T5RVS",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "TheGodlySlug",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Etheria",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Scorch",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Cloudborne",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Ruaboss333",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Cl1pz's Igloo",
+            "al": [
+              "Cl1pz"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Runic",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Prite",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Kai",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Galaxy",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Marshmallow",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Spear",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Oracle",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "The Horizon",
+            "al": [
+              "Horizon"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Pedestal",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Dino's Volcano",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Compendium",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Atlantis",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Tridention",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Era of Civilization",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Vacey",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "JcrimzyMC",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "VIXION",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Exoworld",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Fortsy",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Ashfall",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "MrChadwick",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Progeny",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "VITAL",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Granite Wall",
+            "al": [],
+            "k": "k"
+          },
+          {
+            "t": "Leone",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Crestconomy",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Odyssey",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "AFP Double Life",
+            "al": [
+              "AFP"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Luctoria",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Istoria",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "StoneBloom",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "CiaranPixelz",
+            "al": [
+              "Ciaran"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Valar",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "SwordMasterCody",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "CaptainLights",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "awobbuffet",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Schpood",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Lingulini",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Westhelm",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Solar",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Survival State",
+            "al": [
+              "Survival"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "FENEK(jjkay)",
+            "al": [
+              "FENEK",
+              "jjkay",
+              "jjkay03"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Skipolo",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "MrBeast",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Valor",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "menuhart",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Evergreen",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Ramseyer",
+            "al": [
+              "Ramblock"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Last Dance",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "EmberFall",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Verz",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Neerup",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "PGNP",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Hexa",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Ren",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Pacific",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Loako",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "PUNtoofa",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "MFRT",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Harpz",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Shiniro",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "LilChar",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Barthy",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Cookman",
+            "al": [
+              "Jacob Cookman",
+              "JacobCookman"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Esoria",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "House Wytherus",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Nighty",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Apollo Events",
+            "al": [
+              "Apollo"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Neo",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Protagnst",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Gods and Glory",
+            "al": [
+              "Gods & Glory"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Sancrimson",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "OutCraft",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Project Iris",
+            "al": [
+              "Iris"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Nico",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Prism Events",
+            "al": [
+              "Prism"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "The Storyboard",
+            "al": [
+              "Storyboard"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Dauntless",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Nexus Events",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Crown Events",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Harveyo",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Obscurative",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Friends & Foes",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "ShotGunRaid",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Gappy",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Rotaract",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Shark",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "byelandia",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Nukezy",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Tonk",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Unstable",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "3dbydave",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Annonymous",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Shattered Realm",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Essie Cinematic Universe",
+            "al": [
+              "Essie"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Celestrium",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Duk3y",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Postman",
+            "al": [
+              "The Fellas",
+              "Fellas"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "FireAbe",
+            "al": [
+              "EPICK Events"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "Tizz",
+            "al": [],
+            "k": "d"
+          }
+        ]
+      },
+      {
+        "q": "Name a game people play together in Goonkaria",
+        "a": [
+          {
+            "t": "Minecraft",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Overwatch",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Among Us",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Lethal Company",
+            "al": [
+              "Lethal"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "REPO",
+            "al": [
+              "R.E.P.O"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Meccha Chameleon",
+            "al": [
+              "Meccha"
+            ],
+            "k": "k"
+          },
+          {
+            "t": "Project Zomboid",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "PowerWash Simulator",
+            "al": [
+              "PowerWash Simulator 2",
+              "PowerWash",
+              "Power Wash Simulator"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Roblox",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Peak",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Fortnite",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "Valorant",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Counterstrike",
+            "al": [
+              "CS2"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Deadlock",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Helldivers 2",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Fall Guys",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Jackbox",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Gartic Phone",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Skribbl.io",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "Big Walk",
+            "al": [],
+            "k": "d"
+          }
+        ]
+      },
+      {
+        "q": "Name a server tag someone has in Goonkaria",
+        "a": [
+          {
+            "t": "MATE",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "CRIT",
+            "al": [],
+            "k": "k"
+          },
+          {
+            "t": "COCO",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "FART",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "TFTC",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "HOA",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "INN",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "GLRP",
+            "al": [],
+            "k": "p"
+          },
+          {
+            "t": "COVE",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Lion",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "GOON",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "ROTA",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "GOV",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "Fox",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "CUCK",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "BUST",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "HFTF",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "UNC",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "SSA",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "GULP",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "BBL",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "ODYS",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "IRIS",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "SKCY",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "PNTH",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "SB",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "STAR",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "ISH",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "LUXT",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "MC",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "RDFL",
+            "al": [],
+            "k": "d"
+          }
+        ]
+      },
+      {
+        "q": "Name a citizen of Bifröst (as per the 2.7 census)",
+        "a": [
+          {
+            "t": "Stragedy",
+            "al": [
+              "Strag"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "MyDuckIsOnQuack",
+            "al": [
+              "Quack",
+              "MyDucksOnQuack"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Vadayn",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "b00fswag",
+            "al": [
+              "boof",
+              "boofswag",
+              "b00f"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Parrm",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "TheRealVintage",
+            "al": [
+              "vintage"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Fluixon",
+            "al": [
+              "Flux"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Joshunyek",
+            "al": [
+              "Josh"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "MiaTwintania",
+            "al": [
+              "Mia"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "NarrowFlare",
+            "al": [
+              "Narrow"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "BrendallB",
+            "al": [
+              "Brendall"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "reeselmao",
+            "al": [
+              "reese"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "sarajara",
+            "al": [
+              "sara"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Mikrowave_17",
+            "al": [
+              "mikro",
+              "Mikrowave"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "S_Gryphon",
+            "al": [
+              "Gryphon"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "PhilipKar37",
+            "al": [
+              "Philip",
+              "PhilipKar"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "JasmineGames",
+            "al": [
+              "Jasmine"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Slapples",
+            "al": [],
+            "k": "k"
+          },
+          {
+            "t": "Mr_Rempel",
+            "al": [
+              "Rempel",
+              "Mr Rempel"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "korbiez",
+            "al": [
+              "korb"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "SirDragonBlaster",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Puffachoo",
+            "al": [
+              "Puff"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Gen",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "NovaVanitys",
+            "al": [
+              "NovaVanity"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "IrohsSoup",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Caelaena",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "noamars",
+            "al": [
+              "mars"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Maximalkomma",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "SpookyK",
+            "al": [
+              "Spooky"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "_Jadwiga",
+            "al": [
+              "Jadwiga"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Versiak099",
+            "al": [
+              "Versiak"
+            ],
+            "k": "c"
+          },
+          {
+            "t": "Morgas11",
+            "al": [
+              "Morgas"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "EdHed",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "King_Ender_Man",
+            "al": [
+              "Eman"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "gillyy_",
+            "al": [
+              "gilly"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Verakk",
+            "al": [],
+            "k": "s"
+          },
+          {
+            "t": "just0P",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Avocado_Stapler0",
+            "al": [
+              "avocado",
+              "QuickDonkey9580",
+              "QuickDonkey"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "mantarayx",
+            "al": [
+              "manta"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "leaffix",
+            "al": [
+              "leaf"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "ImLori",
+            "al": [
+              "lori"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "beefyboulevard",
+            "al": [
+              "beefy",
+              "elfe"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Biggiesmalles25",
+            "al": [
+              "biggie"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "_Chazzy",
+            "al": [
+              "Chazzy"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "freshman3297",
+            "al": [
+              "freshman"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "JonnyBoi21",
+            "al": [
+              "jonny",
+              "jonnyboi"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "kyn4",
+            "al": [
+              "kyn"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "must_8",
+            "al": [
+              "must8"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "Lothmeer",
+            "al": [],
+            "k": "d"
+          },
+          {
+            "t": "BlueVOLTZ",
+            "al": [],
+            "k": "r"
+          },
+          {
+            "t": "Estariaka",
+            "al": [
+              "estaria"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Okami_HD",
+            "al": [
+              "Okami"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "_Revok_",
+            "al": [
+              "revok"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "reaper_dragon",
+            "al": [
+              "reaperdragongaming"
+            ],
+            "k": "d"
+          },
+          {
+            "t": "HtoonCrimes",
+            "al": [
+              "htoon"
+            ],
+            "k": "p"
+          },
+          {
+            "t": "Maxiraptor",
+            "al": [
+              "Max"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "emmr0s3",
+            "al": [
+              "emm"
+            ],
+            "k": "s"
+          },
+          {
+            "t": "Kaytrey99",
+            "al": [
+              "Kaytrey"
+            ],
+            "k": "r"
+          },
+          {
+            "t": "GangGouchK",
+            "al": [
+              "Gouch Gunnar"
+            ],
+            "k": "d"
+          }
+        ]
+      }
+    ]
+  }
+}
