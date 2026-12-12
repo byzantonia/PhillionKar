@@ -1,5 +1,7 @@
 ﻿import {resultsMarkup} from './results-view.mjs';
-import {TIER_COLORS,normalize,validatePack,matchAnswer,scoreResults,shareText} from './game-core.mjs';
+import {TIER_COLORS,normalize,matchAnswer,scoreResults,shareText} from './game-core.mjs';
+import {readCatalog,gameForDay,latestDay,gameFingerprint,ORIGINAL_DAY} from './catalog.mjs';
+import {mountNavigation} from './navigation.mjs';
 import {createDescentEngine,configureTiers,tierIds,preferences,tierBlurb,playSfx} from './vendor/engine-adapter.mjs';
 
 const root=document.querySelector('#scene');
@@ -8,15 +10,15 @@ const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}};
 let storageAvailable=true;
 function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));}catch{storageAvailable=false;}}
-let game,fingerprint,engine,ui,state,clock,candidate,feedbackReady=false;
+let pack,catalog,activeDay,navigation,game,fingerprint,engine,ui,state,clock,candidate,feedbackReady=false;
 let history=read(HISTORY,[]);
 const today=()=>new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const score=(results=state.results)=>scoreResults(results,game);
 const maxScore=()=>7*Math.max(...Object.values(game.tiers).map(t=>t.pts));
-function persist(){write(SAVE,{fingerprint,state});}
-function dayNumber(){return Math.max(1,Math.floor((Date.parse(state.date)-Date.UTC(2026,11,10))/86400000)+1);}
+function persist(){const saved={fingerprint,dayId:activeDay.id,state};write(SAVE,saved);write(`${SAVE}:${activeDay.id}`,saved);}
+function dayNumber(){return catalog.days.findIndex(day=>day.id===activeDay.id)+1;}
 function outcome(result){return{answerText:result.answer?.t||result.raw||'',tier:result.answer?tierIds[result.answer.k]:null,points:result.answer?game.tiers[result.answer.k].pts:0,sub:result.answer?tierBlurb(result.answer.k):result.reason==='skipped'?'you let this one swim away.':result.raw?'never made it onto the reef.':'the clock beat you to it.'};}
-function setPhase(){root.dataset.phase=state.phase;}
+function setPhase(){root.dataset.phase=state.phase;navigation?.setDiving(!['intro','done'].includes(state.phase));}
 function homeTitle(){
   const title=root.querySelector('.ds-title');
   title.replaceChildren(...Array.from(game.title.toUpperCase()).map((char,i)=>{const span=document.createElement('span');span.textContent=char;span.style.animationDelay=`${i*.18}s`;return span;}));
@@ -43,18 +45,18 @@ function render(){
   const phase=state.phase;tick();if(state.phase===phase)clock=setInterval(tick,100);
 }
 function renderIntro(){
-  ui.innerHTML=`<div class="ds-intro"><div class="ds-intro-inner"><details class="ds-howto"><summary>how to play</summary><ul><li>7 prompts. same for everyone.</li><li>${game.secs} seconds to name one thing.</li><li>rare answers score big. obvious ones float.</li><li>the pick that feels clever? the school thought of it too.</li><li>every point sinks you 10 metres. ${maxScore()} is the trench.</li><li>replay as often as you like.</li></ul></details><div class="intro-actions"><button class="ds-begin-btn" id="start-button">▼ BEGIN DESCENT ▼</button></div><div class="ds-intro-meta"><span>7 PROMPTS · REPLAY ANYTIME</span></div>${!storageAvailable?'<p class="local-note">Storage unavailable: keep this tab open to finish your dive.</p>':''}</div></div>`;
+  ui.innerHTML=`<div class="ds-intro"><div class="ds-intro-inner"><details class="ds-howto"><summary>how to play</summary><ul><li>7 prompts. same for everyone.</li><li>${game.secs} seconds to name one thing.</li><li>rare answers score big. obvious ones float.</li><li>the pick that feels clever? the school thought of it too.</li><li>every point sinks you 10 metres. ${maxScore()} is the trench.</li><li>replay as often as you like.</li></ul></details><div class="intro-actions"><button class="ds-begin-btn" id="start-button">▼ BEGIN DESCENT ▼</button></div><div class="ds-intro-meta"><span>${esc(activeDay.title)} · ${esc(activeDay.date)}</span><span>REPLAY ANYTIME</span></div>${!storageAvailable?'<p class="local-note">Storage unavailable: keep this tab open to finish your dive.</p>':''}</div></div>`;
   ui.querySelector('#start-button').onclick=begin;
 }
 function begin(){
-  candidate=null;state={phase:'preview',mode:'unlimited',date:today(),index:0,results:[],untimed:false,deadline:Date.now()+3000,draft:''};
+  candidate=null;state={phase:'preview',mode:'unlimited',date:activeDay.date,index:0,results:[],untimed:false,deadline:Date.now()+3000,draft:''};
   playSfx('begin');engine.intro();engine.descendToRound(0,game.qs[0].q,2400);persist();render();
 }
 function next(){
   if(!feedbackReady||state.phase!=='feedback')return;
   if(state.index===6){
     state.phase='done';
-    history.unshift({fingerprint,finishedAt:Date.now(),state:structuredClone(state)});
+    history.unshift({fingerprint,dayId:activeDay.id,finishedAt:Date.now(),state:structuredClone(state)});
     history=history.slice(0,100);write(HISTORY,history);persist();engine.finale();render();return;
   }
   playSfx('descend');
@@ -104,12 +106,12 @@ function renderFeedback(){
   ui.querySelector('#next-button')?.addEventListener('click',next);
 }
 function renderResults(){
-  ui.innerHTML=resultsMarkup(game,state,dayNumber(),score(),history);
+  ui.innerHTML=resultsMarkup(game,state,dayNumber(),score(),history.filter(entry=>entry.fingerprint===fingerprint));
   ui.querySelector('#result-home').onclick=surface;
   ui.querySelector('#replay-button').onclick=begin;
-  ui.querySelector('#native-share').onclick=async()=>{try{await navigator.share({text:shareText(state.results,game,state.untimed,preferences.getPreferences().shareLink?location.href.split(/[?#]/)[0]:'',{mode:state.mode,number:dayNumber()}).trim()});}catch{}};
+  ui.querySelector('#native-share').onclick=async()=>{try{await navigator.share({text:shareText(state.results,game,state.untimed,preferences.getPreferences().shareLink?location.href.split('#')[0]:'',{mode:state.mode,number:dayNumber()}).trim()});}catch{}};
   ui.querySelector('#share-button').onclick=async()=>{
-    const text=shareText(state.results,game,state.untimed,preferences.getPreferences().shareLink?location.href.split(/[?#]/)[0]:'',{mode:state.mode,number:dayNumber()}).trim();
+    const text=shareText(state.results,game,state.untimed,preferences.getPreferences().shareLink?location.href.split('#')[0]:'',{mode:state.mode,number:dayNumber()}).trim();
     try{await navigator.clipboard.writeText(text);ui.querySelector('#share-status').textContent='copied. send it to the school.';}
     catch{const box=ui.querySelector('#manual-share');box.hidden=false;box.value=text;box.focus();box.select();ui.querySelector('#share-status').textContent='copy your results below.';}
   };
@@ -121,15 +123,25 @@ function renderResults(){
     details.querySelectorAll('[data-tier]').forEach(button=>button.onclick=()=>{tier=button.dataset.tier;details.querySelectorAll('[data-tier]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));update();});
   });
 }
-function surface(){clearInterval(clock);state={phase:'intro',mode:'unlimited',date:today(),index:0,results:[],untimed:false};engine.intro();homeTitle();persist();render();}
+function surface(){clearInterval(clock);state={phase:'intro',mode:'unlimited',date:activeDay.date,index:0,results:[],untimed:false};engine.intro();homeTitle();persist();render();}
+function pause(){if(state&&['preview','answering'].includes(state.phase)&&!state.pausedAt){state.pausedAt=Date.now();persist();}}
+function resume(){if(state?.pausedAt){if(state.deadline)state.deadline+=Date.now()-state.pausedAt;delete state.pausedAt;persist();tick();}if(state?.phase==='answering')ui.querySelector('#answer')?.focus({preventScroll:true});}
+function chooseDay(id){
+  clearInterval(clock);persist();activeDay=catalog.days.find(day=>day.id===id);game=gameForDay(pack,id);configureTiers(game);fingerprint=gameFingerprint(game);candidate=null;
+  const saved=read(`${SAVE}:${id}`,null);
+  state=saved?.fingerprint===fingerprint&&validSave(saved.state)?saved.state:{phase:'intro',mode:'unlimited',date:activeDay.date,index:0,results:[],untimed:false};
+  if(state.pausedAt){if(state.deadline)state.deadline+=Date.now()-state.pausedAt;delete state.pausedAt;}
+  const url=new URL(location.href);url.searchParams.set('day',id);window.history.replaceState(null,'',url);
+  engine.intro();restoreEngine();homeTitle();persist();render();
+}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&state&&['preview','answering'].includes(state.phase))tick();});
 document.addEventListener('keydown',event=>{if(event.key==='Enter'&&state?.phase==='feedback'&&feedbackReady&&!document.querySelector('dialog[open]')&&!event.target.closest('button,a,input,textarea,summary')){event.preventDefault();next();}});
-function validSave(saved){
+function validSave(saved,forGame=game){
   if(!saved||!['intro','preview','answering','feedback','done'].includes(saved.phase)||!['daily','unlimited'].includes(saved.mode)||!Number.isInteger(saved.index)||saved.index<0||saved.index>6||!Array.isArray(saved.results)||typeof saved.untimed!=='boolean')return false;
   const count=saved.phase==='done'?7:saved.index+(saved.phase==='feedback'?1:0);
   if(saved.results.length!==count)return false;
   if((saved.phase==='preview'||saved.phase==='answering'&&!saved.untimed)&&!Number.isFinite(saved.deadline))return false;
-  return saved.results.every((r,i)=>r&&(r.answer===null||game.qs[i].a.some(a=>a.t===r.answer?.t&&a.k===r.answer?.k)));
+  return saved.results.every((r,i)=>r&&(r.answer===null||forGame.qs[i].a.some(a=>a.t===r.answer?.t&&a.k===r.answer?.k)));
 }
 function restoreEngine(){
   feedbackReady=false;
@@ -143,14 +155,17 @@ function restoreEngine(){
 async function boot(){
   try{
     const response=await fetch('./phillionkar.json');if(!response.ok)throw new Error('Could not load phillionkar.json.');
-    game=validatePack(await response.json());configureTiers(game);
-    let hash=2166136261;for(const char of JSON.stringify(game)){hash^=char.charCodeAt(0);hash=Math.imul(hash,16777619);}fingerprint=(hash>>>0).toString(16);
-    const saved=read(SAVE,null);
-    state=saved?.fingerprint===fingerprint&&validSave(saved.state)?saved.state:{phase:'intro',mode:'unlimited',date:today(),index:0,results:[],untimed:false};
+    pack=await response.json();catalog=readCatalog(pack);
+    const requested=new URLSearchParams(location.search).get('day');
+    activeDay=catalog.days.find(day=>day.id===requested&&day.date<=today())??latestDay(catalog);
+    game=gameForDay(pack,activeDay.id);configureTiers(game);fingerprint=gameFingerprint(game);
+    const saved=read(`${SAVE}:${activeDay.id}`,null)??read(SAVE,null);
+    state=saved?.fingerprint===fingerprint&&(saved.dayId??ORIGINAL_DAY)===activeDay.id&&validSave(saved.state)?saved.state:{phase:'intro',mode:'unlimited',date:activeDay.date,index:0,results:[],untimed:false};
     if(state.pausedAt){if(state.deadline)state.deadline+=Date.now()-state.pausedAt;delete state.pausedAt;}
-    history=Array.isArray(history)?history.filter(entry=>entry.fingerprint===fingerprint&&validSave(entry.state)&&entry.state.phase==='done'):[];
+    history=Array.isArray(history)?history.filter(entry=>{try{const entryGame=gameForDay(pack,entry.dayId??ORIGINAL_DAY);return entry.fingerprint===gameFingerprint(entryGame)&&validSave(entry.state,entryGame)&&entry.state.phase==='done';}catch{return false;}}):[];
     engine=createDescentEngine(root,{tagline:"THE GOONKARIA DIVE",subline:`7 prompts · ${game.secs} seconds each · rarer answers sink deeper`});homeTitle();
     ui=document.createElement('div');ui.className='game-ui';root.appendChild(ui);
+    navigation=mountNavigation({catalog,getActiveId:()=>activeDay.id,onChoose:chooseDay,onPause:pause,onResume:resume});
     restoreEngine();
     render();
   }catch(error){root.innerHTML=`<div class="error-screen"><h1>NO SIGNAL</h1><p>${esc(error.message)}</p><p>Serve this folder with npm start or GitHub Pages.</p><button class="ds-next-btn" onclick="location.reload()">RETRY</button></div>`;console.error(error);}

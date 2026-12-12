@@ -5,6 +5,6 @@
   "type": "module",
   "scripts": {
     "start": "node scripts/serve.mjs",
-    "test": "node --test tests/game.test.mjs"
+    "test": "node --test tests/game.test.mjs tests/catalog.test.mjs tests/server.test.mjs"
   }
 }

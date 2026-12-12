@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050a14">
+  <title>PhillionKar · Admin</title>
+  <link rel="icon" href="assets/krillion/tiers/krillion.png">
+  <link rel="stylesheet" href="vendor/base.css">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="admin.js"></script>
+</head>
+<body class="admin-page">
+  <main class="admin-container">
+    <header class="admin-header"><div><p class="admin-eyebrow">PHILLIONKAR · LOCALHOST</p><h1>Question & day editor</h1></div><a class="btn-quiet" href="./">Back to the dive</a></header>
+    <p id="admin-status" class="admin-status" role="status">Connecting to the local question file…</p>
+    <div id="admin-content" hidden>
+      <p class="admin-description">Save questions to your library, then choose seven for a dated dive. Saves append to <strong>phillionkar.json</strong> in this checkout. Push the updated JSON to GitHub when you want to publish it.</p>
+      <section class="admin-section" aria-labelledby="question-heading">
+        <p class="admin-eyebrow">QUESTION LIBRARY</p><h2 id="question-heading">Create a question</h2>
+        <form id="question-form">
+          <label class="admin-field">Question<input id="question-prompt" name="prompt" maxlength="500" placeholder="Name a…" required></label>
+          <p class="admin-description">Add every accepted answer and its rarity. Enter aliases on separate lines.</p>
+          <div id="answer-rows"></div>
+          <div class="admin-actions"><button id="add-answer" class="btn-quiet" type="button">Add answer</button><button class="btn-descend" type="submit">Save question</button></div>
+          <p id="question-status" class="admin-status" role="status"></p>
+        </form>
+      </section>
+      <section class="admin-section" aria-labelledby="day-heading">
+        <p class="admin-eyebrow">SEVEN QUESTIONS · ONE DIVE</p><h2 id="day-heading">Create a day</h2>
+        <form id="day-form">
+          <div class="admin-two-columns"><label class="admin-field">Day title<input id="day-title" maxlength="120" placeholder="The next dive" required></label><label class="admin-field">Date<input id="day-date" type="date" required></label></div>
+          <div id="day-questions"></div>
+          <p class="admin-description">Choose seven different questions in their play order. Future days become playable on their date; the latest released day appears on the home screen.</p>
+          <button class="btn-descend" type="submit">Save day</button><p id="day-status" class="admin-status" role="status"></p>
+        </form>
+      </section>
+      <section class="admin-section"><p class="admin-eyebrow">SAVED IN YOUR JSON</p><h2>Your library</h2><p id="library-count" class="admin-description"></p><div id="saved-days"></div><details class="admin-library"><summary>Browse questions</summary><div id="saved-questions"></div></details></section>
+    </div>
+  </main>
+</body>
+</html>
