@@ -18,7 +18,9 @@ test('days can reuse base questions and appended questions without changing orig
   extended.days=[{id:'second',title:'The next dive',date:'2026-12-12',questionIds},{id:'future',title:'Future dive',date:'2026-12-20',questionIds}];
   const catalog=readCatalog(extended);
   assert.equal(gameForDay(extended,'second').qs[0].a[0].t,'Herring');assert.deepEqual(extended.game,original);
-  assert.equal(latestDay(catalog,'2026-12-11').id,'original');assert.equal(latestDay(catalog,'2026-12-12').id,'second');assert.equal(latestDay(catalog,'2026-12-20').id,'future');
+  assert.equal(latestDay(catalog).id,'future');
+  assert.equal(latestDay({...catalog,days:[...catalog.days].reverse()}).id,'future');
+  assert.equal(latestDay(readCatalog(pack)).id,'original');
 });
 test('invalid or duplicate day selections and malformed questions are rejected',()=>{
   const catalog=readCatalog(pack),ids=catalog.questions.map(q=>q.id),day={date:'2026-12-12',title:'New day',questionIds:ids};

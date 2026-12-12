@@ -44,5 +44,5 @@ export function gameForDay(pack,dayId){
   if(!day)throw new Error('This day could not be found.');
   return {...pack.game,qs:day.questionIds.map(id=>{const {id:ignored,...question}=catalog.questions.find(q=>q.id===id);return question;})};
 }
-export function latestDay(catalog,date=localDate()){return catalog.days.filter(day=>day.date<=date).at(-1)??catalog.days[0];}
+export function latestDay(catalog){return catalog.days.reduce((latest,day)=>!latest||day.date>latest.date?day:latest,undefined);}
 export function gameFingerprint(game){let hash=2166136261;for(const char of JSON.stringify(game)){hash^=char.charCodeAt(0);hash=Math.imul(hash,16777619);}return (hash>>>0).toString(16);}

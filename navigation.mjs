@@ -1,4 +1,4 @@
-import {isLocalHostname,localDate,latestDay} from './catalog.mjs';
+import {isLocalHostname,latestDay} from './catalog.mjs';
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function mountNavigation({catalog,onChoose,onPause,onResume,getActiveId}){
   const shell=document.createElement('div');shell.id='navigation';
@@ -14,7 +14,7 @@ export function mountNavigation({catalog,onChoose,onPause,onResume,getActiveId})
   trigger.onclick=()=>open(menu);
   shell.querySelector('#archives-button').onclick=()=>{
     const latest=latestDay(catalog),active=getActiveId();
-    shell.querySelector('#archive-days').innerHTML=catalog.days.filter(day=>day.date<=localDate()).reverse().map(day=>`<button class="archive-day" data-day="${esc(day.id)}" ${day.id===active?'aria-current="page"':''}><span>${esc(day.title)}</span><small>${esc(day.date)} · 7 questions${day.id===latest.id?' · latest':''}${day.id===active?' · selected':''}</small></button>`).join('');
+    shell.querySelector('#archive-days').innerHTML=[...catalog.days].reverse().map(day=>`<button class="archive-day" data-day="${esc(day.id)}" ${day.id===active?'aria-current="page"':''}><span>${esc(day.title)}</span><small>${esc(day.date)} · 7 questions${day.id===latest.id?' · latest':''}${day.id===active?' · selected':''}</small></button>`).join('');
     shell.querySelectorAll('[data-day]').forEach(button=>button.onclick=()=>{archives.close();onChoose(button.dataset.day);});open(archives);
   };
   return {setDiving(value){trigger.dataset.diving=String(value);}};

@@ -12,7 +12,6 @@ let storageAvailable=true;
 function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));}catch{storageAvailable=false;}}
 let pack,catalog,activeDay,navigation,game,fingerprint,engine,ui,state,clock,candidate,feedbackReady=false;
 let history=read(HISTORY,[]);
-const today=()=>new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const score=(results=state.results)=>scoreResults(results,game);
 const maxScore=()=>7*Math.max(...Object.values(game.tiers).map(t=>t.pts));
 function persist(){const saved={fingerprint,dayId:activeDay.id,state};write(SAVE,saved);write(`${SAVE}:${activeDay.id}`,saved);}
@@ -157,7 +156,7 @@ async function boot(){
     const response=await fetch('./phillionkar.json');if(!response.ok)throw new Error('Could not load phillionkar.json.');
     pack=await response.json();catalog=readCatalog(pack);
     const requested=new URLSearchParams(location.search).get('day');
-    activeDay=catalog.days.find(day=>day.id===requested&&day.date<=today())??latestDay(catalog);
+    activeDay=catalog.days.find(day=>day.id===requested)??latestDay(catalog);
     game=gameForDay(pack,activeDay.id);configureTiers(game);fingerprint=gameFingerprint(game);
     const saved=read(`${SAVE}:${activeDay.id}`,null)??read(SAVE,null);
     state=saved?.fingerprint===fingerprint&&(saved.dayId??ORIGINAL_DAY)===activeDay.id&&validSave(saved.state)?saved.state:{phase:'intro',mode:'unlimited',date:activeDay.date,index:0,results:[],untimed:false};

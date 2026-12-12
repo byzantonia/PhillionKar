@@ -28,12 +28,12 @@ Standard GitHub Pages sites are publicly accessible, including when their URL is
 - Canonical names and all supplied aliases are accepted. Matching ignores case, accents, punctuation and spacing. Unambiguous typo suggestions are previewed for confirmation unless this preference is disabled.
 - Rejected answers allow another attempt while the timer runs. At the buzzer, the current draft is submitted; a miss earns zero points.
 - Progress is saved separately for each day on this browser. Opening the menu pauses the timer; closing it resumes. The timer keeps running when you leave the tab without opening a menu.
-- Replay any released day as often as you like. Use PLAY AGAIN on the result screen or choose a day in Archives. There is no daily lock.
+- Replay any saved day as often as you like. Use PLAY AGAIN on the result screen or choose a day in Archives. There is no daily lock.
 - The result screen includes a local logbook, the original dive-log chart, score bands, copy/share controls and expandable answer sheets with search and rarity filters.
 - The original pixel menu contains only Archives on the public site. On localhost it also includes Admin. Puffer Party, other navigation and promotional content remain removed.
 - Sound uses the original synthesized audio and can be toggled with the speaker button.
 
-The latest released day appears on the home screen. Archives lists every released day; future dates remain scheduled until that date. The original seven questions remain the first archived day. There is no remote leaderboard, shared accounts or friends service. No original analytics, advertising, cookie-consent scripts, payment flows, remote API calls or authentication data are bundled. The local game makes no external requests during play.
+The saved day with the latest date appears on the home screen, including future-dated days. Archives lists every saved day, and direct day links still open the selected day. The original seven questions remain the first archived day. There is no remote leaderboard, shared accounts or friends service. No original analytics, advertising, cookie-consent scripts, payment flows, remote API calls or authentication data are bundled. The local game makes no external requests during play.
 
 ## Create questions and days locally
 
