@@ -1,4 +1,4 @@
-﻿# PhillionKar
+# PhillionKar
 
 A private-use adaptation of Krillion's daily dive using all seven questions, accepted answers, aliases, rarity tiers, and the 25-second timer from `phillionkar.json`.
 
@@ -39,7 +39,7 @@ The latest released day appears on the home screen. Archives lists every release
 
 1. Run `npm start` from this checkout. If an older preview server is still running, stop it and restart it to load the new admin endpoints.
 2. Open http://localhost:4173, open the menu, and choose **Admin** (or visit http://localhost:4173/admin.html).
-3. Enter a question and add accepted answers, rarity tiers and aliases (one alias per line), then click **Save question**.
+3. Enter a question, then add answers individually or expand **Paste a list of answers**. Paste one answer per line, choose a default rarity and click **Add pasted answers**. Blank lines and duplicate answers are skipped. Answer, Rarity and comma-separated Aliases share one row (stacked on narrow screens). Adjust individual rarities as needed, then click **Save question**.
 4. Enter a day title and date, select seven different questions in play order, then click **Save day**.
 5. The editor appends to the local `phillionkar.json` file. Commit and push that JSON to `main` to publish the new questions/days on GitHub Pages.
 
