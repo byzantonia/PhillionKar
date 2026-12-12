@@ -1,5 +1,6 @@
 import {isLocalHostname,localDate,validateQuestion,validateDay} from './catalog.mjs';
 import {normalize} from './game-core.mjs';
+import {enhanceRaritySelect} from './rarity-picker.mjs';
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let catalog,editingQuestionId=null;
 const status=document.querySelector('#admin-status');
@@ -23,6 +24,7 @@ function addAnswer({name='',tier='p',aliases=[],update=true}={}){
   const row=document.createElement('fieldset');row.className='admin-answer-row';
   row.innerHTML=`<legend>Accepted answer</legend><div class="admin-answer-fields"><label class="admin-field">Answer<input class="answer-name" maxlength="160" required></label><label class="admin-field">Rarity<select class="answer-tier">${Object.entries(catalog.tiers).map(([key,tier])=>`<option value="${key}">${esc(tier.n)} · ${tier.pts} points</option>`).join('')}</select></label><label class="admin-field">Aliases (comma separated)<input class="answer-aliases" placeholder="Nickname, alternative spelling"></label></div><button type="button" class="remove-answer">Remove answer</button>`;
   row.querySelector('.answer-name').value=name;row.querySelector('.answer-tier').value=tier;row.querySelector('.answer-aliases').value=aliases.join(', ');
+  enhanceRaritySelect(row.querySelector('.answer-tier'));
   document.querySelector('#answer-rows').appendChild(row);
   row.querySelector('.remove-answer').onclick=()=>{if(document.querySelectorAll('.admin-answer-row').length>1)row.remove();updateRemoveButtons();};
   if(update)updateRemoveButtons();return row;
@@ -75,6 +77,6 @@ document.querySelector('#day-form').onsubmit=async event=>{
 };
 async function boot(){
   if(!isLocalHostname(location.hostname)){status.textContent='Admin is available only on localhost. Open the game locally with npm start.';return;}
-  try{await loadCatalog();document.querySelector('#bulk-rarity').innerHTML=Object.entries(catalog.tiers).map(([key,tier])=>`<option value="${key}">${esc(tier.n)} · ${tier.pts} points</option>`).join('');addAnswer();document.querySelector('#day-date').value=localDate();document.querySelector('#admin-content').hidden=false;status.textContent='Connected to phillionkar.json. Changes save to the local file.';}catch(error){status.textContent=error.message;}
+  try{await loadCatalog();document.querySelector('#bulk-rarity').innerHTML=Object.entries(catalog.tiers).map(([key,tier])=>`<option value="${key}">${esc(tier.n)} · ${tier.pts} points</option>`).join('');enhanceRaritySelect(document.querySelector('#bulk-rarity'));addAnswer();document.querySelector('#day-date').value=localDate();document.querySelector('#admin-content').hidden=false;status.textContent='Connected to phillionkar.json. Changes save to the local file.';}catch(error){status.textContent=error.message;}
 }
 boot();
