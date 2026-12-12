@@ -5831,7 +5831,7 @@
         {
           "t": "Dugnaldo",
           "k": "r",
-          "al": []
+          "al": ["dug"]
         },
         {
           "t": "dumbflux",
@@ -11375,6 +11375,11 @@
         },
         {
           "t": "WitheringRiser",
+          "k": "d",
+          "al": []
+        },
+        {
+          "t": "Sajsteve",
           "k": "d",
           "al": []
         },
