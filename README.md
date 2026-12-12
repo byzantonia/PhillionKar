@@ -41,9 +41,11 @@ The latest released day appears on the home screen. Archives lists every release
 2. Open http://localhost:4173, open the menu, and choose **Admin** (or visit http://localhost:4173/admin.html).
 3. Enter a question, then add answers individually or expand **Paste a list of answers**. Paste one answer per line, choose a default rarity and click **Add pasted answers**. Blank lines and duplicate answers are skipped. Answer, Rarity and comma-separated Aliases share one row (stacked on narrow screens). Adjust individual rarities as needed, then click **Save question**.
 4. Enter a day title and date, select seven different questions in play order, then click **Save day**.
-5. The editor appends to the local `phillionkar.json` file. Commit and push that JSON to `main` to publish the new questions/days on GitHub Pages.
+5. The editor saves to the local `phillionkar.json` file. Commit and push that JSON to `main` to publish the new questions/days on GitHub Pages.
 
-The local server listens only on the loopback interface. Writes require an allowed localhost hostname, a same-origin request and a server-issued admin token. Invalid data is rejected; writes are serialized and use a temporary file plus atomic rename. Existing questions/days and the original pack are preserved.
+To edit a saved question, expand **Browse questions** and click **Edit** beside it. The editor loads its prompt, answers, rarity tiers and comma-separated aliases. **Save changes** updates that question in place; **Cancel edit** returns to creating a new question. Editing keeps the question ID and all day references, and updates every day that uses it. Restart `npm start` after updating the app to load the editing endpoint.
+
+The local server listens only on the loopback interface. Writes require an allowed localhost hostname, a same-origin request and a server-issued admin token. Invalid data is rejected; writes are serialized and use a temporary file plus atomic rename. Creating content appends it; editing replaces only the selected question’s prompt and answers. Other questions and day references are preserved.
 
 GitHub Pages hosts the playable archive but cannot write to your checkout. The Admin menu item and form are unavailable on the public hostname. The admin page is not a remote editing service and does not commit or push automatically.
 

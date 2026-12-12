@@ -9,7 +9,7 @@ export function createGameServer({root=resolve('.'),dataPath=resolve(root,'phill
   root=resolve(root);const token=randomBytes(32).toString('hex');let pending=Promise.resolve();
   const load=async()=>JSON.parse((await readFile(dataPath,'utf8')).replace(/^\uFEFF/,''));
   const json=(res,status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(value));};
-  function append(operation){
+  function mutate(operation){
     const task=pending.then(async()=>{
       const pack=await load();readCatalog(pack);const result=operation(pack);readCatalog(pack);
       const temporary=join(dirname(dataPath),`.phillionkar-${randomUUID()}.tmp`);
@@ -27,22 +27,34 @@ export function createGameServer({root=resolve('.'),dataPath=resolve(root,'phill
           if(req.headers.origin&&req.headers.origin!==origin.origin)return json(res,403,{error:'Same-origin access only.'});
           const pack=await load();return json(res,200,{...readCatalog(pack),tiers:pack.game.tiers,token});
         }
-        if(req.method!=='POST')return json(res,405,{error:'Method not allowed.'});
+        if(!['POST','PUT'].includes(req.method))return json(res,405,{error:'Method not allowed.'});
         if(req.headers.origin!==origin.origin||req.headers['x-admin-token']!==token)return json(res,403,{error:'Reload the localhost admin page before saving.'});
         let size=0;const chunks=[];for await(const chunk of req){size+=chunk.length;if(size>1024*1024){json(res,413,{error:'The submission is too large.'});return;}chunks.push(chunk);}
         let input;try{input=JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{return json(res,400,{error:'Invalid JSON.'});}
         try{
-          if(pathname==='/api/admin/questions'){
+          const editQuestion=pathname.match(/^\/api\/admin\/questions\/([^/]+)$/);
+          if(req.method==='PUT'&&editQuestion){
+            const id=editQuestion[1],question=validateQuestion(input);
+            await mutate(pack=>{
+              const baseIndex=pack.game.qs.findIndex((_,index)=>id===`base-${index+1}`);
+              if(baseIndex>=0){pack.game.qs[baseIndex]={...pack.game.qs[baseIndex],...question};return;}
+              const index=pack.questions?.findIndex(existing=>existing.id===id)??-1;
+              if(index<0)throw Object.assign(new Error('This question no longer exists. Reload the question list.'),{status:404});
+              pack.questions[index]={...pack.questions[index],...question,id};
+            });
+            return json(res,200,{question:{...question,id}});
+          }
+          if(req.method==='POST'&&pathname==='/api/admin/questions'){
             const question=validateQuestion(input);question.id=`q-${randomUUID()}`;
-            await append(pack=>{pack.questions??=[];pack.questions.push(question);});
+            await mutate(pack=>{pack.questions??=[];pack.questions.push(question);});
             return json(res,201,{question});
           }
-          if(pathname==='/api/admin/days'){
-            const day=await append(pack=>{const catalog=readCatalog(pack),day={...validateDay(input,catalog.questions,catalog.days),id:`day-${randomUUID()}`};pack.days??=[];pack.days.push(day);return day;});
+          if(req.method==='POST'&&pathname==='/api/admin/days'){
+            const day=await mutate(pack=>{const catalog=readCatalog(pack),day={...validateDay(input,catalog.questions,catalog.days),id:`day-${randomUUID()}`};pack.days??=[];pack.days.push(day);return day;});
             return json(res,201,{day});
           }
           return json(res,404,{error:'Unknown admin endpoint.'});
-        }catch(error){return json(res,error.code?500:400,{error:error.message});}
+        }catch(error){return json(res,error.status??(error.code?500:400),{error:error.message});}
       }
       if(!['GET','HEAD'].includes(req.method))return json(res,405,{error:'Method not allowed.'});
       const file=resolve(root,'.'+(pathname==='/'?'/index.html':pathname));

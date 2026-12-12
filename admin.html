@@ -15,7 +15,7 @@
     <header class="admin-header"><div><p class="admin-eyebrow">PHILLIONKAR · LOCALHOST</p><h1>Question & day editor</h1></div><a class="btn-quiet" href="./">Back to the dive</a></header>
     <p id="admin-status" class="admin-status" role="status">Connecting to the local question file…</p>
     <div id="admin-content" hidden>
-      <p class="admin-description">Save questions to your library, then choose seven for a dated dive. Saves append to <strong>phillionkar.json</strong> in this checkout. Push the updated JSON to GitHub when you want to publish it.</p>
+      <p class="admin-description">Create or edit questions in your library, then choose seven for a dated dive. Changes save to <strong>phillionkar.json</strong> in this checkout. Push the updated JSON to GitHub when you want to publish it.</p>
       <section class="admin-section" aria-labelledby="question-heading">
         <p class="admin-eyebrow">QUESTION LIBRARY</p><h2 id="question-heading">Create a question</h2>
         <form id="question-form">
@@ -28,7 +28,8 @@
             <p id="bulk-status" class="admin-status" role="status"></p>
           </details>
           <div id="answer-rows"></div>
-          <div class="admin-actions"><button id="add-answer" class="btn-quiet" type="button">Add answer</button><button class="btn-descend" type="submit">Save question</button></div>
+          <p id="edit-notice" class="admin-description" hidden>Changes update every day that uses this question.</p>
+          <div class="admin-actions"><button id="add-answer" class="btn-quiet" type="button">Add answer</button><button id="save-question" class="btn-descend" type="submit">Save question</button><button id="cancel-edit" class="btn-quiet" type="button" hidden>Cancel edit</button></div>
           <p id="question-status" class="admin-status" role="status"></p>
         </form>
       </section>
